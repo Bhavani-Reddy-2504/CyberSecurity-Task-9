@@ -1,0 +1,18 @@
+Task 9 – Nmap Network Scanning Analysis
+
+The target host was successfully identified as active on the local network.
+Initial scanning confirmed that the system responded to network probes,
+indicating that it was reachable and online.
+
+During port scanning, all tested TCP ports appeared in a filtered state. This
+suggests that the target system is protected by firewall rules that block or
+silently drop incoming scan packets. Such behavior is typical of modern
+operating systems with default firewall configurations enabled.
+
+Further scanning using firewall bypass techniques demonstrated that limited
+information can still be obtained despite filtering. The absence of openly
+exposed services reduces the risk of direct exploitation.
+
+Overall, the results indicate a reasonably secured network host with effective
+firewall protections. The task successfully demonstrated practical Nmap usage
+and realistic scan outcomes encountered during real-world security assessments.
